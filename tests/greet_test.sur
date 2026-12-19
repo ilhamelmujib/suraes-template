@@ -1,0 +1,6 @@
+import greet.{greeting}
+
+@test
+fun greets() {
+    assertEq(greeting("suraes"), "Hello, suraes!")
+}

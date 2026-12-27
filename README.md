@@ -1,6 +1,6 @@
-# suraes project template
+# Suraes project template
 
-A starting point for a [suraes](https://github.com/ilhamelmujib/suraes) program. Press
+A starting point for a [Suraes](https://github.com/ilhamelmujib/suraes) program. Press
 **Use this template** on GitHub, then set `name` in `suraes.toml` to your program's name
 (lowercase letters, digits and `_`); `suraes build` writes `build/<name>`.
 
